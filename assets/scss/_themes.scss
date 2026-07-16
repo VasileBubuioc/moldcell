@@ -1,0 +1,103 @@
+:root {
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+
+  --container-max: 1200px;
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+
+  --color-bg: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f9fafb;
+  --color-surface-sunken: #eef0f3;
+  --color-border: #dfe3e8;
+  --color-border-strong: #c3c9d2;
+
+  --color-text: #1a1d23;
+  --color-text-muted: #5b6472;
+  --color-text-subtle: #8a929e;
+  --color-text-inverse: #ffffff;
+
+  --color-primary: #2b59ff;
+  --color-primary-hover: #1e46d6;
+  --color-primary-contrast: #ffffff;
+
+  --color-focus: #2b59ff;
+
+  --color-success: #128a52;
+  --color-success-bg: #dff5e9;
+  --color-danger: #c62828;
+  --color-danger-bg: #fdeaea;
+
+  --badge-new-bg: #e5f0ff;
+  --badge-new-text: #1848c4;
+  --badge-sale-bg: #fdeaea;
+  --badge-sale-text: #c62828;
+  --badge-top-bg: #fff4d9;
+  --badge-top-text: #8a5a00;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06),
+    0 1px 3px rgba(16, 24, 40, 0.1);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.1),
+    0 2px 4px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0 12px 32px rgba(16, 24, 40, 0.16);
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #0f1216;
+  --color-surface: #191d24;
+  --color-surface-hover: #20252e;
+  --color-surface-sunken: #12161c;
+  --color-border: #2a303a;
+  --color-border-strong: #3b434f;
+
+  --color-text: #eef1f5;
+  --color-text-muted: #a3adba;
+  --color-text-subtle: #737d8c;
+  --color-text-inverse: #0f1216;
+
+  --color-primary: #6b8bff;
+  --color-primary-hover: #849fff;
+  --color-primary-contrast: #0f1216;
+
+  --color-focus: #849fff;
+
+  --color-success: #4ecb8b;
+  --color-success-bg: #10281d;
+  --color-danger: #ff6b6b;
+  --color-danger-bg: #2a1516;
+
+  --badge-new-bg: #16233f;
+  --badge-new-text: #9bb6ff;
+  --badge-sale-bg: #2a1516;
+  --badge-sale-text: #ff9c9c;
+  --badge-top-bg: #2e2410;
+  --badge-top-text: #ffcf70;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+}

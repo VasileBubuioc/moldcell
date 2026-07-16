@@ -1,0 +1,5 @@
+{
+  // Nuxt generates a fully-configured tsconfig at .nuxt/tsconfig.json.
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "extends": "./.nuxt/tsconfig.json"
+}
